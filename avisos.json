@@ -1,5 +1,11 @@
 [
   {
+    "id": "atualizacao-obrigatoria-233",
+    "titulo": "⚠️ ATUALIZAÇÃO OBRIGATÓRIA",
+    "mensagem": "Saiu a versão nova do RYZEN. Atualiza agora em ryzencloud.base44.app e instala o APK novo por cima — a versão antiga vai parar de funcionar.",
+    "link": "https://ryzencloud.base44.app/"
+  },
+  {
     "id": "Fique Atento nas notificações do ryzen",
     "titulo": " Feliz Ano Novo🥳",
     "mensagem": "A Ryzen Equipe deseja boas festas e bons jogos."
